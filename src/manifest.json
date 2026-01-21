@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "kakuyomuLinkToMyPage",
+  "version": "1.0.0",
+  "description": "Add link to bookmark for Kakuyomu episode page toolbar",
+  "content_scripts": [{
+    "matches": ["https://kakuyomu.jp/works/*/episodes/*"],
+    "js": ["jquery-4.0.0.min.js","content.js"]
+  }]
+}

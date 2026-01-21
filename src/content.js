@@ -1,0 +1,1 @@
+$("#worksEpisodesEpisodeHeader-tools").prepend($(`<p class="ui-tooltip ui-tooltip-bottom" data-ui-tooltip-label="MyPage"><a href="/my/antenna">My</a></p>`));
